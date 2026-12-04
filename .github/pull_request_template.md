@@ -4,8 +4,11 @@
 ## Testing
 <!-- Each check with its exact command and its pasted output. Run the checks before claiming that something works. -->
 
+## Decisions and tradeoffs
+<!-- Each decision made in this change, the option that was not taken, and what the choice costs. Say which decisions are Andres's to confirm. -->
+
 ## How to revert
 <!-- The exact steps or command that undo this change, and anything that would not be undone by them. -->
 
 ## AI review
-<!-- The reviewer subagent's count line, then each Important finding with how it was fixed or the one-line reason it was closed. Say how many review rounds ran. -->
+<!-- AI means artificial intelligence, and this section holds the review done by the reviewer subagent. Put the reviewer's count line first, then each Important finding with how it was fixed or the one-line reason it was closed. Say how many review rounds ran. -->
